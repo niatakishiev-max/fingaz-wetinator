@@ -130,9 +130,10 @@ h3 { margin: 16px 0 0; font-size: 18px; }
 .hero-wordmark {
   width: min(720px, 100%);
   margin: 2px 0 30px;
-  filter: invert(1);
-  mix-blend-mode: multiply;
+  padding: clamp(18px, 3vw, 42px);
+  background: var(--foreground);
 }
+.hero-wordmark img { width: 100%; filter: invert(1); }
 
 .story-section, .materials-section, .price-section, .plan-section {
   position: relative;
