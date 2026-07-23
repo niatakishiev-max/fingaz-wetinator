@@ -43,7 +43,7 @@ img, video { display: block; max-width: 100%; }
 }
 
 .brand-mark { display: block; width: clamp(112px, 14vw, 172px); }
-.brand-mark img { width: 100%; height: auto; filter: invert(1); mix-blend-mode: multiply; }
+.brand-mark img { width: 100%; height: auto; }
 .nav {
   display: flex;
   flex-wrap: wrap;
@@ -189,5 +189,8 @@ h3 { margin: 16px 0 0; font-size: 18px; }
   h1 { font-size: clamp(52px, 18vw, 88px); }
   .primary-action, .secondary-action { width: 100%; }
 }
+
+
+
 
 
