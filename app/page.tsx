@@ -1,4 +1,5 @@
-﻿const videos = [
+﻿import { Send } from "lucide-react";
+const videos = [
   { src: "/assets/product-duo.mp4", type: "video/mp4" },
   { src: "/assets/product-7900.mp4", type: "video/mp4" },
 ];
@@ -22,13 +23,13 @@ export default function Home() {
       </header>
 
       <section className="hero" id="top">
-        <h1 className="visually-hidden">Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев и тернтейблистов</h1>
+        <h1 className="visually-hidden">Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев и тёрнтейблистов</h1>
         <div className="hero-copy ru-copy">
           <div className="hero-wordmark"><img src="/assets/brand-wordmark-tight.png" alt="Fingaz Wetinator" /></div>
           <a className="hero-purchase-link" href="#price">Приобрести</a>
           <div className="hero-details">
             <p className="lead">
-              Это увлажнитель для пальцев для виниловых диджеев и тернтейблистов, созданный для уверенного контакта с винилом: достаточно добавить немного воды, и больше не нужно облизывать пальцы. Он дает лучшее сцепление с пластинкой, стабильный контроль во время скретча, битджагглинга и диджей-сета.
+              Это увлажнитель для пальцев для виниловых диджеев и тёрнтейблистов, созданный для уверенного контакта с винилом: достаточно добавить немного воды, и больше не нужно облизывать пальцы. Он дает лучшее сцепление с пластинкой, стабильный контроль во время скретча, битджагглинга и диджей-сета.
             </p>
           </div>
         </div>
@@ -105,7 +106,8 @@ export default function Home() {
         <img className="footer-wordmark" src="/assets/brand-wordmark-tight.png" alt="Fingaz Wetinator" />
         <div className="footer-contacts">
           <a href="tel:+79955908143">+7 995 590-81-43</a>
-          <a href="https://t.me/djnizami" target="_blank" rel="noreferrer">Telegram @djnizami</a>
+          <a className="telegram-link" href="https://t.me/djnizami" target="_blank" rel="noreferrer" aria-label="Telegram @djnizami" title="Telegram @djnizami"><Send aria-hidden="true" size={18} strokeWidth={1.8} /></a>
+          <a href="https://djnizami.ru" target="_blank" rel="noreferrer">djnizami.ru</a>
           <span>Saint-Petersburg</span>
         </div>
         <p>© 2026</p>
@@ -113,6 +115,8 @@ export default function Home() {
     </main>
   );
 }
+
+
 
 
 
