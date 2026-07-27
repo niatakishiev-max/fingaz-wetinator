@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -17,7 +18,9 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Inter, Arial, Helvetica, sans-serif;
+  font-family: "Manrope", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 a { color: inherit; text-decoration: none; }
 img, video { display: block; max-width: 100%; }
@@ -66,12 +69,22 @@ img, video { display: block; max-width: 100%; }
 .nav a:hover, .nav a:focus-visible { color: var(--foreground); }
 .purchase-link {
   justify-self: start;
-  color: var(--foreground);
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  border: 1px solid var(--foreground);
+  background: var(--foreground);
+  color: #fff;
   font-size: 13px;
   font-weight: 900;
   text-transform: uppercase;
 }
-.purchase-link:hover, .purchase-link:focus-visible { color: var(--accent); }
+.purchase-link:hover, .purchase-link:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
 
 .language-switch {
   min-width: 52px;
