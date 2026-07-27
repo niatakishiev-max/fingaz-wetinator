@@ -25,6 +25,7 @@ export default function Home() {
         <h1 className="visually-hidden">Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев и тернтейблистов</h1>
         <div className="hero-copy ru-copy">
           <div className="hero-wordmark"><img src="/assets/brand-wordmark-tight.png" alt="Fingaz Wetinator" /></div>
+          <a className="hero-purchase-link" href="#price">Приобрести</a>
           <div className="hero-details">
             <p className="lead">
               Это увлажнитель для пальцев для виниловых диджеев и тернтейблистов, созданный для уверенного контакта с винилом: достаточно добавить немного воды, и больше не нужно облизывать пальцы. Он дает лучшее сцепление с пластинкой, стабильный контроль во время скретча, битджагглинга и диджей-сета.
@@ -33,6 +34,7 @@ export default function Home() {
         </div>
         <div className="hero-copy en-copy">
           <div className="hero-wordmark"><img src="/assets/brand-wordmark-tight.png" alt="Fingaz Wetinator" /></div>
+          <a className="hero-purchase-link" href="#price">Buy</a>
           <div className="hero-details">
             <p className="lead">
               This is a finger moisturizer for vinyl DJs and turntablists, made for confident vinyl contact: just add a little water and you no longer need to lick your fingers. It provides better grip on the record and stable control during scratching, beat juggling, and DJ sets.
@@ -111,3 +113,6 @@ export default function Home() {
     </main>
   );
 }
+
+
+
