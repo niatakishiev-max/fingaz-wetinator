@@ -2,9 +2,9 @@
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев",
+  title: "Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев и тёрнтейблистов",
   description:
-    "Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев и тёрнтейблистов. Добавьте воду для уверенного контроля пластинки во время скретча и битджагглинга.",
+    "Просто добавьте немного воды, и больше не нужно облизывать пальцы.",
   openGraph: {
     title: "Fingaz Wetinator - уверенный контроль винила",
     description:
@@ -29,4 +29,5 @@ export default function RootLayout({
     </html>
   );
 }
+
 
