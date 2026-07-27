@@ -1,7 +1,8 @@
-const videos = [
+﻿const videos = [
   { src: "/assets/product-duo.mp4", type: "video/mp4" },
   { src: "/assets/product-7900.mp4", type: "video/mp4" },
 ];
+
 export default function Home() {
   return (
     <main className="site-shell">
@@ -10,17 +11,18 @@ export default function Home() {
         <a className="brand-mark" href="#top" aria-label="Fingaz Wetinator">
           <img src="/assets/brand-wide.png" alt="Fingaz Wetinator" />
         </a>
-        <a className="purchase-link" href="#price"><span className="ru-copy">Приобрести</span><span className="en-copy">Buy</span></a>
-
-
+        <a className="purchase-link" href="#price">
+          <span className="ru-copy">Приобрести</span>
+          <span className="en-copy">Buy</span>
+        </a>
         <label className="language-switch" htmlFor="language-toggle">
           <span className="ru-copy">EN</span>
           <span className="en-copy">RU</span>
         </label>
-
       </header>
 
       <section className="hero" id="top">
+        <h1 className="visually-hidden">Fingaz Wetinator - увлажнитель для пальцев для виниловых диджеев и тернтейблистов</h1>
         <div className="hero-copy ru-copy">
           <div className="hero-wordmark"><img src="/assets/brand-wordmark-tight.png" alt="Fingaz Wetinator" /></div>
           <div className="hero-details">
@@ -36,7 +38,9 @@ export default function Home() {
               This is a finger moisturizer for vinyl DJs and turntablists, made for confident vinyl contact: just add a little water and you no longer need to lick your fingers. It provides better grip on the record and stable control during scratching, beat juggling, and DJ sets.
             </p>
           </div>
-        </div>      </section>
+        </div>
+      </section>
+
       <section className="materials-section" id="mounting">
         <div className="section-heading ru-copy">
           <p className="eyebrow">как крепится</p>
@@ -62,7 +66,8 @@ export default function Home() {
               </video>
             </div>
           ))}
-        </div>      </section>
+        </div>
+      </section>
 
       <section className="price-section" id="price">
         <div className="price-card">
@@ -74,7 +79,7 @@ export default function Home() {
               <a href="tel:+79955908143">+7 995 590-81-43</a>
               <a href="https://t.me/djnizami" target="_blank" rel="noreferrer">Telegram @djnizami</a>
             </div>
-            <p className="delivery-note">Отправка из Санкт-Петербурга любой курьерской службой за ваш счёт.</p>
+            <p className="delivery-note">Отправка из Санкт-Петербурга любой курьерской службой за ваш счет.</p>
           </div>
           <div className="en-copy">
             <p className="eyebrow">price</p>
