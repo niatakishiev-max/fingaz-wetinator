@@ -354,7 +354,7 @@ h3 { margin: 16px 0 0; font-size: 18px; }
     margin-left: calc(50% - 50vw);
   }
   .video-tile { width: 100%; }
-  .lead { font-size: clamp(14px, calc(7vw - 19px), 30px); }
+  .lead { font-size: clamp(18px, 2vw, 24px); }
   .hero { min-height: auto; }
 
   .gallery { grid-template-columns: 1fr; }
@@ -370,6 +370,7 @@ h3 { margin: 16px 0 0; font-size: 18px; }
   h1 { font-size: clamp(52px, 18vw, 88px); }
   .primary-action, .secondary-action { width: 100%; }
 }
+
 
 
 
