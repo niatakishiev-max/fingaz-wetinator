@@ -80,7 +80,7 @@ export default function Home() {
             <p className="bundle-price">2 шт. - 1300 рублей</p>
             <div className="order-contacts" aria-label="Контакты для заказа">
               <a href="tel:+79955908143">+7 995 590-81-43</a>
-              <a href="https://t.me/djnizami" target="_blank" rel="noreferrer">Telegram @djnizami</a>
+              <a className="telegram-order-link" href="https://t.me/djnizami" target="_blank" rel="noreferrer"><Send aria-hidden="true" size={18} strokeWidth={1.8} />@djnizami</a>
             </div>
             <p className="delivery-note">Отправка из Санкт-Петербурга любой курьерской службой за ваш счет.</p>
           </div>
@@ -90,7 +90,7 @@ export default function Home() {
             <p className="bundle-price">2 pieces - $17</p>
             <div className="order-contacts" aria-label="Order contacts">
               <a href="tel:+79955908143">+7 995 590-81-43</a>
-              <a href="https://t.me/djnizami" target="_blank" rel="noreferrer">Telegram @djnizami</a>
+              <a className="telegram-order-link" href="https://t.me/djnizami" target="_blank" rel="noreferrer"><Send aria-hidden="true" size={18} strokeWidth={1.8} />@djnizami</a>
             </div>
             <p className="delivery-note">Ships from Saint-Petersburg via any courier service at your expense.</p>
           </div>
@@ -115,6 +115,7 @@ export default function Home() {
     </main>
   );
 }
+
 
 
 

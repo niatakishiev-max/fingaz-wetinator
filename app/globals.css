@@ -278,6 +278,11 @@ h3 { margin: 16px 0 0; font-size: 18px; }
   font-weight: 400;
 }
 .order-contacts a:hover, .order-contacts a:focus-visible { color: var(--accent); }
+.telegram-order-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
 .delivery-note {
   max-width: 36ch;
   margin: 28px 0 0;
@@ -365,6 +370,7 @@ h3 { margin: 16px 0 0; font-size: 18px; }
   h1 { font-size: clamp(52px, 18vw, 88px); }
   .primary-action, .secondary-action { width: 100%; }
 }
+
 
 
 
