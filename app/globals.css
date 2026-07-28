@@ -1,4 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -26,13 +26,6 @@ a { color: inherit; text-decoration: none; }
 img, video { display: block; max-width: 100%; }
 
 .site-shell { min-height: 100vh; overflow: hidden; background: var(--background); }
-.language-toggle { position: absolute; opacity: 0; pointer-events: none; }
-.en-copy, .nav.en-copy, .hero-copy.en-copy { display: none; }
-.language-toggle:checked ~ * .ru-copy { display: none; }
-.language-toggle:checked ~ * .en-copy { display: revert; }
-.language-toggle:checked ~ * .nav.en-copy { display: flex; }
-.language-toggle:checked ~ * .hero-copy.en-copy { display: grid; }
-
 .topbar {
   position: sticky;
   top: 0;
