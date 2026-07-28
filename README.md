@@ -1,29 +1,57 @@
 ﻿# Fingaz Wetinator
 
-One-page bilingual product and portfolio website for Fingaz Wetinator, a finger moisturizer for DJs and turntablists.
+Product landing page for Fingaz Wetinator, a compact finger moisturizer for vinyl DJs and turntablists. The site is a bilingual one-page presentation with product demonstration videos, purchase contacts, prices, and delivery details.
 
-## What the website is for
+## Live preview
 
-The page explains the tool in seconds, shows the product and its mounting method, gives the local price for each language, and prepares a clear path to ordering. It is intentionally structured as both a practical product landing page and a compact portfolio case.
+[fingaz-wetinator.ni-atakishiev.chatgpt.site](https://fingaz-wetinator.ni-atakishiev.chatgpt.site)
 
-## First-version structure
+## Product message
 
-1. Hero: Fingaz Wetinator and the main benefit for vinyl control.
-2. Product story: hygienic finger moisture for scratching, beat juggling, and DJ sets.
-3. Mounting: standard 45-adapter fit plus adhesive placement options.
-4. Product gallery and brand motion.
-5. Price: 700 RUB per piece in Russian, $9 per piece in English.
-6. Ordering block: to be connected after packaged product photos and contact details are provided.
+Fingaz Wetinator is a practical tool for confident vinyl control. Add a little water to improve grip on the record during scratching, beat juggling, and DJ sets, without licking your fingers.
 
-## Content sources
+## Site sections
 
-- Instagram posts provided by the project owner.
-- Product renders, brand graphics, and videos supplied locally.
-- Packaged product photography is pending and will replace or extend the current gallery.
+1. Brand and concise product explanation.
+2. Fit for the standard 45-adapter hole and alternative adhesive placement.
+3. Two vertical product demonstration videos.
+4. Purchase information: single-piece and two-piece prices, phone, Telegram, and delivery.
+5. Footer with contact and creator links.
 
-## Run locally
+## Languages and prices
+
+| Version | Single piece | Two pieces |
+| --- | ---: | ---: |
+| Russian | 700 RUB | 1300 RUB |
+| English | $9 | $17 |
+
+The language control changes the visible copy without a page reload.
+
+## Technology
+
+- React 19 and TypeScript.
+- Next.js / Vinext.
+- CSS layout and responsive breakpoints without a component library.
+- Lucide React for the Telegram icon.
+
+## Local development
 
 ```bash
 npm.cmd install
 npm.cmd run dev
 ```
+
+Build the production version:
+
+```bash
+npm.cmd run build
+```
+
+## Project documentation
+
+- [Project brief](docs/PROJECT.md)
+- [Technical guide](docs/TECHNICAL.md)
+
+## Planned domain setup
+
+The intended primary domain is `fingaz-wetinator.ru`. The alternative `fingazwetinator.ru` should redirect to the primary address once both domains are registered and connected to hosting.
