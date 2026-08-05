@@ -4,7 +4,7 @@ Product landing page for Fingaz Wetinator, a compact finger moisturizer for viny
 
 ## Live preview
 
-[fingaz-wetinator.ni-atakishiev.chatgpt.site](https://fingaz-wetinator.ni-atakishiev.chatgpt.site)
+[fingaz-wetinator.ru](https://fingaz-wetinator.ru)
 
 ## Product message
 
