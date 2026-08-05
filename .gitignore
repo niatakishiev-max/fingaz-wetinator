@@ -41,3 +41,20 @@ next-env.d.ts
 /outputs/
 /work/
 /.npm-cache/
+# local design and print production files
+/output/
+/fingaz-wetinator-test.tgz
+/tsconfig.tsbuildinfo
+
+# raw local video exports not used by the website
+/public/assets/product-7895.mp4
+/public/assets/product-7898.mov
+/public/assets/product-7898.mp4
+/public/assets/product-7900.mov
+
+# temporary search-engine verification exports
+/public/adf2c2b9f4d2b232.html
+/public/yandex_adf2c2b9f4d2b232.html
+/yandex-webmaster-verification/
+/scripts/create_fingaz_flyer.py
+/public/assets/flyer-wordmark-black.png

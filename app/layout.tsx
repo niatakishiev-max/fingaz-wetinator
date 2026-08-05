@@ -24,7 +24,11 @@ export const metadata: Metadata = {
     description: "Увлажнитель для пальцев для виниловых диджеев и тёрнтейблистов.",
     images: ["/assets/product-open.png"],
   },
-  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+  icons: {
+    icon: [{ url: "/favicon-120.png", type: "image/png", sizes: "120x120" }],
+    shortcut: "/favicon-120.png",
+    apple: "/favicon-120.png",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
